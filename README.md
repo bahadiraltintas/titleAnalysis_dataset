@@ -4,7 +4,7 @@ A longitudinal dataset of **89,993 English-language scholarly article titles** s
 
 This repository contains the frozen research dataset associated with the study:
 
-> Altintas, B. (2026). *The Changing Structure and Lexical Diversity of Scholarly Article Titles, 2018–2026.*
+> Altintas, B. (2026). *Structural Standardization and Lexical Diversity in Scholarly Article Titles in the LLM Era*
 
 The dataset is independent of presumed AI authorship. Its records were not selected using AI-related keywords, and it does not contain AI-generated or human-written authorship labels.
 
